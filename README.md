@@ -28,7 +28,7 @@ https://leetcode.com/u/aR2rfq1gdh/
 
 | Level | Count |
 |-------|-------|
-| 🟢 Easy | 54 |
+| 🟢 Easy | 55 |
 | 🟡 Medium | 23 |
 | 🔴 Hard | 1 |
 | **Total** | **59** |
@@ -111,6 +111,7 @@ leetcode-solutions/
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 
 | 3345 | Smallest Divisible Digit Product I |
 | 3364 | Minimum Positive Sum Subarray  |
+| 3411 | Maximum Subarray With Equal Products  |
 | 3471 | Find the Largest Almost Missing Integer |
 | 3498 | Reverse Degree of a String |
 | 3550 | Smallest Index With Digit Sum Equal to Index |
