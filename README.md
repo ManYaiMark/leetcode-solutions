@@ -28,7 +28,7 @@ https://leetcode.com/u/aR2rfq1gdh/
 
 | Level | Count |
 |-------|-------|
-| 🟢 Easy | 55 |
+| 🟢 Easy | 56 |
 | 🟡 Medium | 23 |
 | 🔴 Hard | 1 |
 | **Total** | **59** |
@@ -100,6 +100,7 @@ leetcode-solutions/
 | 1967 | Number of Strings That Appear as Substrings in Word |
 | 1979 | Find Greatest Common Divisor of Array |
 | 2089 | Find Target Indices After Sorting Array |
+| 2124 | Check if All A's Appears Before All B's |
 | 2243 | Calculate Digit Sum of a String |
 | 2409 | Count Days Spent Together |
 | 2778 | Sum of Squares of Special Elements |
