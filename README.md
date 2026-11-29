@@ -28,7 +28,7 @@ https://leetcode.com/u/aR2rfq1gdh/
 
 | Level | Count |
 |-------|-------|
-| 🟢 Easy | 56 |
+| 🟢 Easy | 57 |
 | 🟡 Medium | 23 |
 | 🔴 Hard | 1 |
 | **Total** | **59** |
@@ -111,6 +111,7 @@ leetcode-solutions/
 | 3090 | Maximum Length Substring With Two Occurrences | 
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 
 | 3345 | Smallest Divisible Digit Product I |
+| 3360 | Stone Removal Game |
 | 3364 | Minimum Positive Sum Subarray  |
 | 3411 | Maximum Subarray With Equal Products  |
 | 3471 | Find the Largest Almost Missing Integer |
