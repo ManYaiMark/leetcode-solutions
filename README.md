@@ -28,7 +28,7 @@ https://leetcode.com/u/aR2rfq1gdh/
 
 | Level | Count |
 |-------|-------|
-| 🟢 Easy | 57 |
+| 🟢 Easy | 58 |
 | 🟡 Medium | 23 |
 | 🔴 Hard | 1 |
 | **Total** | **59** |
@@ -89,6 +89,7 @@ leetcode-solutions/
 | 104 | Maximum Depth of Binary Tree |
 | 108 |Convert Sorted Array to Binary Search Tree |
 | 110 |Balanced Binary Tree |
+| 111 |Minimum Depth of Binary Tree |
 | 628 |Maximum Product of Three Numbers |
 | 836 | Rectangle Overlap |
 | 1021 | Remove Outermost Parentheses |
